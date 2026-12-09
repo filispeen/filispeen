@@ -8,10 +8,6 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=filispeen&color=58A6FF&style=flat-square)
 
----
-<img src="https://raw.githubusercontent.com/DenverCoder1/minimalistic-wallpaper-collection/main/images/alejagalesa-mount-fuji.jpg" />
-
----
 </div>
 
 ## About
