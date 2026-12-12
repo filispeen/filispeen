@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 402" width="840" height="402" role="img" aria-label="GitHub activity and recent releases for filispeen">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.75"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="401" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="1" y="36" width="838" height="365" rx="7" fill="url(#grid)" opacity="0.45"/>
+
+  <line x1="1" y1="36" x2="839" y2="36" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="22" cy="18" r="3.5" fill="#1a7f37"/>
+  <text x="34" y="22" class="mono" font-size="11" fill="#475569" letter-spacing="0.8">TELEMETRY // GITHUB ACTIVITY</text>
+  <text x="816" y="22" class="mono" font-size="10.5" fill="#64748b" text-anchor="end">UPDATED 2026-12-12 08:40 UTC</text>
+
+  <text x="24" y="60" class="mono" font-size="11" font-weight="700" fill="#0284c7" letter-spacing="0.8">RECENT RELEASES</text>
+  <text x="24" y="80" class="mono" font-size="10" fill="#64748b" letter-spacing="0.6">REPOSITORY</text>
+  <text x="460" y="80" class="mono" font-size="10" fill="#64748b" letter-spacing="0.6">TAG</text>
+  <text x="816" y="80" class="mono" font-size="10" fill="#64748b" text-anchor="end" letter-spacing="0.6">DATE</text>
+  <line x1="16" y1="88" x2="824" y2="88" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="24" y="111" class="mono" font-size="12" fill="#0f172a">pear.rs</text>
+  <rect x="460" y="98" width="60.400000000000006" height="18" rx="3" fill="#e0f2fe" stroke="#bae6fd" stroke-width="0.8"/>
+  <text x="468" y="110" class="mono" font-size="11" fill="#0284c7">v0.1.0</text>
+  <text x="816" y="111" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-12</text>
+  <rect x="16" y="120" width="808" height="26" rx="3" fill="#f1f5f9"/>
+  <text x="24" y="137" class="mono" font-size="12" fill="#0f172a">EDPE</text>
+  <rect x="460" y="124" width="60.400000000000006" height="18" rx="3" fill="#e0f2fe" stroke="#bae6fd" stroke-width="0.8"/>
+  <text x="468" y="136" class="mono" font-size="11" fill="#0284c7">v0.8.4</text>
+  <text x="816" y="137" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-09</text>
+  <text x="24" y="163" class="mono" font-size="12" fill="#0f172a">EDPE</text>
+  <rect x="460" y="150" width="60.400000000000006" height="18" rx="3" fill="#e0f2fe" stroke="#bae6fd" stroke-width="0.8"/>
+  <text x="468" y="162" class="mono" font-size="11" fill="#0284c7">v0.8.3</text>
+  <text x="816" y="163" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-09</text>
+  <rect x="16" y="172" width="808" height="26" rx="3" fill="#f1f5f9"/>
+  <text x="24" y="189" class="mono" font-size="12" fill="#0f172a">discord.lua</text>
+  <rect x="460" y="176" width="60.400000000000006" height="18" rx="3" fill="#e0f2fe" stroke="#bae6fd" stroke-width="0.8"/>
+  <text x="468" y="188" class="mono" font-size="11" fill="#0284c7">v1.4.0</text>
+  <text x="816" y="189" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-06</text>
+
+  <text x="24" y="222" class="mono" font-size="11" font-weight="700" fill="#0284c7" letter-spacing="0.8">ACTIVE REPOSITORIES</text>
+  <text x="24" y="242" class="mono" font-size="10" fill="#64748b" letter-spacing="0.6">REPOSITORY</text>
+  <text x="460" y="242" class="mono" font-size="10" fill="#64748b" letter-spacing="0.6">LANGUAGE</text>
+  <text x="670" y="242" class="mono" font-size="10" fill="#64748b" text-anchor="end" letter-spacing="0.6">STARS</text>
+  <text x="816" y="242" class="mono" font-size="10" fill="#64748b" text-anchor="end" letter-spacing="0.6">PUSHED</text>
+  <line x1="16" y1="250" x2="824" y2="250" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="24" y="273" class="mono" font-size="12" fill="#0f172a">EDPE</text>
+  <text x="460" y="273" class="mono" font-size="11.5" fill="#334155">C++</text>
+  <text x="670" y="273" class="mono" font-size="11.5" fill="#475569" text-anchor="end">★ 17</text>
+  <text x="816" y="273" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-12</text>
+  <rect x="16" y="282" width="808" height="26" rx="3" fill="#f1f5f9"/>
+  <text x="24" y="299" class="mono" font-size="12" fill="#0f172a">pear.rs</text>
+  <text x="460" y="299" class="mono" font-size="11.5" fill="#334155">Rust</text>
+  <text x="670" y="299" class="mono" font-size="11.5" fill="#475569" text-anchor="end">★ 0</text>
+  <text x="816" y="299" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-12</text>
+  <text x="24" y="325" class="mono" font-size="12" fill="#0f172a">steam-fake-play</text>
+  <text x="460" y="325" class="mono" font-size="11.5" fill="#334155">Lua</text>
+  <text x="670" y="325" class="mono" font-size="11.5" fill="#475569" text-anchor="end">★ 0</text>
+  <text x="816" y="325" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-09</text>
+  <rect x="16" y="334" width="808" height="26" rx="3" fill="#f1f5f9"/>
+  <text x="24" y="351" class="mono" font-size="12" fill="#0f172a">MSOPRedesign</text>
+  <text x="460" y="351" class="mono" font-size="11.5" fill="#334155">CSS</text>
+  <text x="670" y="351" class="mono" font-size="11.5" fill="#475569" text-anchor="end">★ 0</text>
+  <text x="816" y="351" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-06</text>
+  <text x="24" y="377" class="mono" font-size="12" fill="#0f172a">discord.lua</text>
+  <text x="460" y="377" class="mono" font-size="11.5" fill="#334155">Lua</text>
+  <text x="670" y="377" class="mono" font-size="11.5" fill="#475569" text-anchor="end">★ 5</text>
+  <text x="816" y="377" class="mono" font-size="11.5" fill="#475569" text-anchor="end">2026-12-06</text>
+</svg>
