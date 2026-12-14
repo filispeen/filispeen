@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>filispeen.github.io — Systems, Graphics &amp; Tools</title>
+    <meta
+      name="description"
+      content="Personal developer portfolio of filispeen — C++/Vulkan graphics, Rust systems tooling, Lua libraries, and web utilities."
+    />
+    <meta property="og:title" content="filispeen.github.io — Systems, Graphics &amp; Tools" />
+    <meta
+      property="og:description"
+      content="Personal developer portfolio of filispeen — interactive WebGL ASCII ocean wave shader and TUI project catalog."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#050506" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <canvas id="wave-canvas" data-testid="wave-canvas" aria-hidden="true"></canvas>
+
+    <header class="top-bar">
+      <div class="top-bar-inner">
+        <div class="top-bar-left">
+          <a href="#top" id="brand-link" class="brand" aria-label="filispeen home — scroll to top">
+            filispeen.github.io
+          </a>
+          <span id="hud-stats" class="hud-stats" aria-label="Renderer telemetry" aria-live="off"></span>
+        </div>
+
+        <div id="lang-switch" class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="false">UK</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-card">
+          <div class="card-chrome">
+            <span class="chrome-title">
+              <span class="chrome-box" aria-hidden="true">┌─</span>
+              <span id="hero-card-label">IDENTITY</span>
+            </span>
+            <span class="chrome-meta" aria-hidden="true">C++ · RUST · LUA · WEB</span>
+          </div>
+
+          <div class="hero-body">
+            <p class="prompt-line">
+              <span class="prompt-sigil" aria-hidden="true">$</span>
+              <span id="hero-prompt">whoami</span>
+            </p>
+
+            <h1 id="hero-heading" class="hero-title">
+              <span id="hero-handle">filispeen</span><span class="cursor-block" aria-hidden="true"></span>
+            </h1>
+
+            <p id="hero-role" class="hero-role">Graphics &amp; Systems Engineer</p>
+            <p id="hero-bio" class="hero-bio">
+              Building real-time rendering engines, low-overhead Rust CLI tools, Lua runtime libraries, and precision web utilities. Focused on deterministic performance, clean interfaces, and zero bloat.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" id="hero-primary-cta" class="btn-primary">
+                <span aria-hidden="true">↓</span>
+                <span id="hero-primary-cta-text">PROJECTS</span>
+                <span id="hero-project-count" class="cta-count">[04]</span>
+              </a>
+              <a
+                href="https://github.com/filispeen"
+                id="hero-secondary-cta"
+                class="btn-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span id="hero-secondary-cta-text">GITHUB</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-hints" aria-label="Keyboard shortcuts">
+            <span class="hint-item">
+              <kbd>J</kbd><span class="hint-slash" aria-hidden="true">/</span><kbd>K</kbd>
+              <span id="hint-nav">navigate</span>
+            </span>
+            <span class="hint-sep" aria-hidden="true">·</span>
+            <span class="hint-item">
+              <kbd>ENTER</kbd>
+              <span id="hint-open">inspect</span>
+            </span>
+            <span class="hint-sep" aria-hidden="true">·</span>
+            <span class="hint-item">
+              <kbd>/</kbd>
+              <span id="hint-search">search</span>
+            </span>
+            <span class="hint-sep" aria-hidden="true">·</span>
+            <span class="hint-item hint-waves" id="hint-waves">Click / Drag waves</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects-section" aria-labelledby="projects-heading">
+        <div class="projects-header">
+          <div class="projects-heading-group">
+            <span class="section-kicker">
+              <span class="chrome-box" aria-hidden="true">┌─</span>
+              <span id="projects-section-label">CATALOG</span>
+            </span>
+            <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+            <p id="projects-subtitle" class="section-subtitle">
+              Filter by stack, search live, or step through entries with keyboard shortcuts.
+            </p>
+          </div>
+          <div id="projects-counter" class="projects-counter" aria-live="polite">04 / 04</div>
+        </div>
+
+        <div class="projects-shell">
+          <div class="projects-toolbar">
+            <div id="category-tabs" class="category-tabs" role="tablist" aria-label="Project categories"></div>
+
+            <div class="search-wrap">
+              <label for="project-search" class="sr-only" id="search-label">Search projects</label>
+              <span class="search-prefix" aria-hidden="true">/</span>
+              <input
+                id="project-search"
+                class="search-input"
+                type="search"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Filter by name, description, or stack..."
+              />
+              <button
+                type="button"
+                id="search-clear"
+                class="search-clear"
+                aria-label="Clear search"
+                hidden
+              >
+                ×
+              </button>
+            </div>
+          </div>
+
+          <div class="table-head" aria-hidden="true">
+            <span id="col-index" class="col-index">#</span>
+            <span id="col-project" class="col-project">PROJECT</span>
+            <span id="col-stack" class="col-stack">STACK</span>
+            <span id="col-status" class="col-status">STATUS</span>
+          </div>
+
+          <div id="project-list" class="project-list" role="list" data-testid="project-list"></div>
+
+          <div id="projects-empty" class="projects-empty" hidden>
+            <p id="empty-title" class="empty-title">No matching projects found.</p>
+            <p id="empty-body" class="empty-body">
+              Try another keyword or clear active category filters.
+            </p>
+            <button type="button" id="empty-reset" class="btn-secondary">Reset filters</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span id="footer-built" class="footer-note">
+          Static ES modules · Zero frameworks · WebGL ASCII wave simulation
+        </span>
+        <a
+          href="https://github.com/filispeen"
+          id="footer-github"
+          class="footer-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          github.com/filispeen ↗
+        </a>
+      </div>
+    </footer>
+
+    <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-frame">
+        <header class="dialog-header">
+          <div class="dialog-title-wrap">
+            <h2 id="dialog-title" class="dialog-title"></h2>
+            <div id="dialog-meta" class="dialog-meta"></div>
+          </div>
+          <button
+            type="button"
+            id="dialog-close"
+            class="dialog-close"
+            aria-label="Close project details"
+          >
+            [ESC] CLOSE
+          </button>
+        </header>
+
+        <div class="dialog-body">
+          <div class="ascii-panel">
+            <div class="ascii-panel-bar">
+              <div class="ascii-tabs" role="tablist" aria-label="Diagram view">
+                <button
+                  type="button"
+                  id="tab-preview"
+                  class="ascii-tab"
+                  role="tab"
+                  data-view="preview"
+                  aria-selected="true"
+                >
+                  ASCII PREVIEW
+                </button>
+                <button
+                  type="button"
+                  id="tab-arch"
+                  class="ascii-tab"
+                  role="tab"
+                  data-view="arch"
+                  aria-selected="false"
+                >
+                  ARCHITECTURE
+                </button>
+              </div>
+              <span id="dialog-slug" class="dialog-slug" aria-hidden="true"></span>
+            </div>
+            <pre id="dialog-ascii" class="ascii-stage"></pre>
+          </div>
+
+          <p id="dialog-desc" class="dialog-desc"></p>
+
+          <div class="dialog-section">
+            <h3 id="dialog-highlights-title" class="dialog-section-title">KEY HIGHLIGHTS</h3>
+            <ul id="dialog-highlights" class="dialog-highlights"></ul>
+          </div>
+
+          <div class="dialog-grid">
+            <div class="dialog-section">
+              <h3 id="dialog-stack-title" class="dialog-section-title">TECH STACK</h3>
+              <p id="dialog-stack" class="dialog-stack"></p>
+            </div>
+
+            <div class="dialog-section">
+              <h3 id="dialog-links-title" class="dialog-section-title">LINKS</h3>
+              <div id="dialog-links" class="dialog-links"></div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="dialog-footer">
+          <button type="button" id="dialog-prev" class="dialog-nav-btn" aria-label="Previous project">
+            <span aria-hidden="true">←</span>
+            <span id="dialog-prev-text">PREV</span>
+          </button>
+          <span id="dialog-position" class="dialog-position">01 / 04</span>
+          <button type="button" id="dialog-next" class="dialog-nav-btn" aria-label="Next project">
+            <span id="dialog-next-text">NEXT</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </footer>
+      </div>
+    </dialog>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
