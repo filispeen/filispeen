@@ -4,7 +4,7 @@
  * Pipeline:
  *   1. WebGL 2-pass renderer:
  *      - Pass 1: 2D wave equation ping-pong FBO simulation using 16-bit fixed-point
- *        RGBA packing (RG = h_curr, BA = h_prev) — works on all WebGL1/mobile GPUs
+ *        RGBA packing (RG = h_curr, BA = h_prev) - works on all WebGL1/mobile GPUs
  *        without OES_texture_float, with zero 8-bit quantization lock.
  *      - Directional dipole force along cursor velocity vector (waves continue
  *        propagating forward and decay naturally after pointer stops).
@@ -1081,7 +1081,7 @@ export function createAsciiWaveRenderer(canvas, options = {}) {
 
   function handlePointerDown(e) {
     if (isDestroyed || !cssWidth || !cssHeight) return;
-    // Never block or prevent default on UI controls — ripples radiate underneath!
+    // Never block or prevent default on UI controls - ripples radiate underneath!
     const nx = Math.max(0, Math.min(1, e.clientX / cssWidth));
     const ny = Math.max(0, Math.min(1, 1 - e.clientY / cssHeight));
     triggerClickWave(nx, 1 - ny);

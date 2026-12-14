@@ -10,11 +10,11 @@ export const SUPPORTED_LANGS = Object.freeze(['en', 'uk']);
 export const DICTIONARY = Object.freeze({
   en: Object.freeze({
     meta: {
-      title: 'filispeen.github.io — Systems, Graphics & Tools',
-      description: 'Personal developer portfolio of filispeen — C++/Vulkan graphics, Rust systems tooling, Lua libraries, and web utilities.',
+      title: 'filispeen.github.io - Systems, Graphics & Tools',
+      description: 'Personal developer portfolio of filispeen - C++/DirectX graphics, Rust systems tooling, Lua libraries, and web utilities.',
     },
     nav: {
-      brandAria: 'filispeen home — scroll to top',
+      brandAria: 'filispeen home - scroll to top',
       langSwitchAria: 'Language switcher',
       statsAria: 'Renderer telemetry',
     },
@@ -85,8 +85,8 @@ export const DICTIONARY = Object.freeze({
   }),
   uk: Object.freeze({
     meta: {
-      title: 'filispeen.github.io — Графіка, Системи та Інструменти',
-      description: 'Особисте портфоліо filispeen — C++/Vulkan графіка, системні утиліти на Rust, бібліотеки Lua та веб-інструменти.',
+      title: 'filispeen.github.io - Графіка, Системи та Інструменти',
+      description: 'Особисте портфоліо filispeen - C++/DirectX графіка, системні утиліти на Rust, бібліотеки Lua та веб-інструменти.',
     },
     nav: {
       brandAria: 'filispeen на початок сторінки',
@@ -105,7 +105,7 @@ export const DICTIONARY = Object.freeze({
         nav: 'навігація',
         open: 'деталі',
         search: 'пошук',
-        waves: 'Клік / Рух — хвилі',
+        waves: 'Клік / Рух - хвилі',
       },
     },
     projects: {

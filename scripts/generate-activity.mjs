@@ -61,7 +61,7 @@ function truncate(value, maxLen) {
 }
 
 function formatDate(iso) {
-  if (!iso) return "—";
+  if (!iso) return "-";
   return iso.slice(0, 10);
 }
 
@@ -109,7 +109,7 @@ async function fetchActivityData() {
 
   const activeRepos = filteredRepos.slice(0, MAX_REPOS).map((repo) => ({
     name: repo.name,
-    language: repo.language || "—",
+    language: repo.language || "-",
     stars: repo.stargazers_count ?? 0,
     pushedAt: formatDate(repo.pushed_at),
   }));

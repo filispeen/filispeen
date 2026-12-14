@@ -12,14 +12,14 @@ export const PROJECTS = Object.freeze([
     category: 'gfx',
     status: 'ACTIVE',
     year: '2026',
-    stack: ['C++20', 'Vulkan', 'GLSL', 'ImGui', 'CMake'],
+    stack: ['C++20', 'DirectX', 'GLSL', 'ImGui', 'CMake'],
     shortDesc: {
-      en: 'Deferred PBR rendering engine and real-time post-processing sandbox built on Vulkan.',
-      uk: 'Рушій відкладеного PBR-рендерингу та пісочниця пост-обробки реального часу на Vulkan.',
+      en: 'Deferred PBR rendering engine and real-time post-processing sandbox built on DirectX.',
+      uk: 'Рушій відкладеного PBR-рендерингу та пісочниця пост-обробки реального часу на DirectX.',
     },
     fullDesc: {
-      en: 'EDPE (Experimental Deferred Pipeline Engine) is a modular C++20 and Vulkan renderer designed for rapid shader iteration, clustered lighting experiments, and GPU frame-time profiling. It combines a render-graph scheduler with live GLSL hot-reloading so passes can be tweaked without restarting the scene.',
-      uk: 'EDPE (Experimental Deferred Pipeline Engine) — модульний рендерер на C++20 та Vulkan для швидкої ітерації шейдерів, експериментів із кластерним освітленням і профілювання часу кадру GPU. Поєднує планувальник render-graph із гарячим перезавантаженням GLSL без перезапуску сцени.',
+      en: 'EDPE (Experimental Deferred Pipeline Engine) is a modular C++20 and DirectX renderer designed for rapid shader iteration, clustered lighting experiments, and GPU frame-time profiling. It combines a render-graph scheduler with live GLSL hot-reloading so passes can be tweaked without restarting the scene.',
+      uk: 'EDPE (Experimental Deferred Pipeline Engine) - модульний рендерер на C++20 та DirectX для швидкої ітерації шейдерів, експериментів із кластерним освітленням і профілювання часу кадру GPU. Поєднує планувальник render-graph із гарячим перезавантаженням GLSL без перезапуску сцени.',
     },
     highlights: {
       en: [
@@ -44,7 +44,7 @@ export const PROJECTS = Object.freeze([
       '  ██╔══╝  ██║  ██║██╔═══╝ ██╔══╝  ',
       '  ███████╗██████╔╝██║     ███████╗',
       '  ╚══════╝╚═════╝ ╚═╝     ╚══════╝',
-      '  // Vulkan Deferred PBR Engine   ',
+      '  // DirectX Deferred PBR Engine   ',
     ].join('\n'),
     asciiArch: [
       '+---------------+     +------------------+     +--------------+',

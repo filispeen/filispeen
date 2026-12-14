@@ -18,9 +18,9 @@
  */
 
 export const TINT_PRESETS = Object.freeze({
-  amber: Object.freeze([217, 155, 68]),  // #d99b44 — warm desaturated amber
-  green: Object.freeze([88, 196, 132]),  // #58c484 — soft phosphor sage
-  cyan: Object.freeze([86, 184, 204]),   // #56b8cc — deep-sea muted cyan
+  amber: Object.freeze([217, 155, 68]),  // #d99b44 - warm desaturated amber
+  green: Object.freeze([88, 196, 132]),  // #58c484 - soft phosphor sage
+  cyan: Object.freeze([86, 184, 204]),   // #56b8cc - deep-sea muted cyan
 });
 
 export const SITE_CONFIG = {

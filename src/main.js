@@ -236,7 +236,7 @@ function refreshProjects() {
     row.dataset.index = String(idx);
     row.setAttribute(
       'aria-label',
-      `${project.name} — ${project.shortDesc[state.lang]} (${dict.projects.rowActionHint})`,
+      `${project.name} - ${project.shortDesc[state.lang]} (${dict.projects.rowActionHint})`,
     );
 
     const idxEl = document.createElement('span');

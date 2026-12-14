@@ -115,7 +115,7 @@ test('projects catalog has 4 bilingual projects all dated 2026 and filterProject
 
   // Localized search works in Ukrainian and English
   assert.equal(filterProjects({ query: 'корутинах', lang: 'uk' })[0]?.id, 'discord-lua');
-  assert.equal(filterProjects({ query: 'vulkan', lang: 'en' })[0]?.id, 'edpe');
+  assert.equal(filterProjects({ query: 'DirectX', lang: 'en' })[0]?.id, 'edpe');
   assert.equal(filterProjects({ query: 'nonexistent-xyz' }).length, 0);
   assert.equal(getProjectById('EDPE')?.id, 'edpe');
 });
