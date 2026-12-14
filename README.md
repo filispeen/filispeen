@@ -42,11 +42,14 @@ I'm Eli (`filispeen`), working on DirectX 11/12 graphics mods, Rust desktop apps
   <img alt="" src="./assets/divider-dark.svg" width="100%">
 </picture>
 
-### Stack
+## Stack
 
-- Systems and graphics: C++20, Rust, DirectX 11/12, HLSL, DLL proxying, upscaling and frame generation(more of in terms of architecture design)
-- Desktop and frontend: GPUI, ImGui, TypeScript, React
-- Scripting: Lua, Luvit, Python, Javascript
+### Core (Hands-on)
+- Lua, Luvit, Python, JavaScript
+
+### Architecture & AI-assisted Implementation
+- **Systems & Graphics:** C++20, Rust, DirectX 11/12, HLSL, DLL proxying, upscaling & frame generation
+- **Desktop & Frontend:** GPUI, ImGui, TypeScript, React
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
